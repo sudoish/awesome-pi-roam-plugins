@@ -1,0 +1,18 @@
+README.md
+  h_8a472ace01776f 87
+README.zh-CN.md
+  h_8a472ace01776f 87
+registry.json
+  h_8a472ace01776f 533-544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "91a22ba6ea65170bc68ea6cf0b8dc1cca1efba8e",
+  "prompts": {},
+  "humans": {
+    "h_8a472ace01776f": {
+      "author": "Thiago Pacheco <hi@sudoish.com>"
+    }
+  }
+}
